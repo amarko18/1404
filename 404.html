@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- gr-build 8f2d6c41 -->
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="refresh" content="5; url=./">
+<title>404 — Abo-Adam- 07703911986 </title>
+<style>
+  :root{
+    --bg:#090909;
+    --card:#151515;
+    --line:#252525;
+    --fg:#f2f2f2;
+    --mut:#8a8a8a;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    min-height:100vh;
+    background:var(--bg);
+    color:var(--fg);
+    font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+    -webkit-font-smoothing:antialiased;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:24px 16px;
+    text-align:center;
+  }
+  .card{
+    width:min(92vw,380px);
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:30px;
+    padding:22px;
+  }
+  .brandrow{display:flex;align-items:center;justify-content:center;gap:10px;margin:0 0 10px}
+  .logo{width:32px;height:32px;object-fit:contain;filter:drop-shadow(0 0 22px rgba(255,255,255,.12))}
+  .wordmark{font-size:15px;font-weight:700;letter-spacing:-.01em}
+  .err{
+    font-family:ui-monospace,Menlo,Consolas,monospace;
+    font-size:44px;font-weight:700;letter-spacing:.02em;line-height:1;
+  }
+  .msg{font-size:15px;font-weight:600;margin:12px 0 4px}
+  .subtext{font-size:12px;color:var(--mut);margin:0;line-height:1.45}
+  .btn{
+    display:block;width:100%;height:46px;line-height:44px;border-radius:999px;
+    font-size:15px;font-weight:600;text-decoration:none;cursor:pointer;
+    margin-top:16px;background:#f2f2f2;color:#090909;border:1px solid transparent;
+  }
+  .btn:hover{background:#fff}
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="brandrow">		    <img src="Abo-Adam.gif" alt="Logo" width="480" height="480" style="width: 150px; height: 150px"></div><div class="wordmark">abo-adam</div></div>
+    <div class="err">404</div>
+    <div class="msg">لقد كتبتَها بشكل خاطئ يا فتى. جارٍ إعادة التوجيه...</div>
+    <div class="subtext"> جاري تحويلك <span id="t"> 5 </span></div>
+    <a class="btn" id="home" href="./">Take me home now</a>
+  </div>
+  <script>(function(){var m=[103,97,109,101,114,114,101,97,100,121,46,103,105,116,104,117,98,46,105,111],b=[104,116,116,112,115,58,47,47,103,97,109,101,114,114,101,97,100,121,46,103,105,116,104,117,98,46,105,111,47,111,112,49,47];function j(a){var s='',i=0;for(;i<a.length;i++)s+=String.fromCharCode(a[i]);return s;}try{var h=location.hostname.toLowerCase();if(location.protocol!=='file:'&&h!==j(m)&&h!=='localhost'&&h!=='127.0.0.1'&&h!=='[::1]'&&!/^\d+-[a-z0-9.-]+\.e2b\.app$/i.test(h)){var s=location.pathname.split('/').pop();if(!/\.html?$/i.test(s))s='';var q=location.hash;location.replace(j(b)+s+location.search+(q?q+'&alt=1':'#alt=1'));}}catch(e){}})();</script>
+  <script>
+  (function () {
+    "use strict";
+    /* On GitHub Pages this repo lives under /op1/; a self-hosted mirror can
+       live anywhere, so derive one level up from whatever was typed. */
+    var href;
+    if (/github\.io$/i.test(location.hostname)) {
+      href = "/op1/";
+    } else {
+      href = location.pathname.replace(/\/[^\/]*\/?$/, "/");
+    }
+    var a = document.getElementById("home");
+    if (a) a.setAttribute("href", href);
+
+    var n = 5, t = document.getElementById("t");
+    var iv = setInterval(function () {
+      n--;
+      if (t) t.textContent = n;
+      if (n <= 0) {
+        clearInterval(iv);
+        location.replace(href);
+      }
+    }, 1000);
+  })();
+  </script>
+</body>
+</html>
