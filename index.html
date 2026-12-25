@@ -2,7 +2,6 @@
 <html lang="en" manifest="cache.appcache">
 <head>
 <meta charset="utf-8">
-<!-- gr-build 8f2d6c41 -->
 <title> Abo-Adam- 07703911986 13.XX - 14.04 </title>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -48,31 +47,27 @@ hr{border:none;border-top:1px solid #1a1a1a;margin:14px 0}
 }
 
 #note{margin-top:18px;font-size:11px;color:#444;min-height:18px;text-align:center;}
-
-html[dir="rtl"] .lbl{white-space:normal}
 </style>
 </head>
 <body>
 <div id="w">
   <div class="brand">
     <img src="Abo-Adam.gif" alt="Logo" width="480" height="480" style="width: 150px; height: 150px">
-    Abo-Adam | 9.XX - 14.05
+    Abo-Adam | 13.XX - 14.04
   </div>
-  <div class="row"><span class="lbl" data-i18n="fw">Firmware</span><span class="val" id="v-fw">detecting...</span></div>
-  <div class="row"><span class="lbl" data-i18n="support">Support</span><span class="val" id="v-sup">&mdash;</span></div>
-  <div class="row"><span class="lbl" data-i18n="status">Status</span><span class="val" id="v-st">detecting firmware...</span></div>
-  <div class="row"><span class="lbl" data-i18n="cache">Cache</span><span class="val" id="v-cache">&mdash;</span></div>
+  <div class="row"><span class="lbl">Firmware</span><span class="val" id="v-fw">detecting...</span></div>
+  <div class="row"><span class="lbl">Support</span><span class="val" id="v-sup">&mdash;</span></div>
+  <div class="row"><span class="lbl">Status</span><span class="val" id="v-st">detecting firmware...</span></div>
+  <div class="row"><span class="lbl">Cache</span><span class="val" id="v-cache">&mdash;</span></div>
   <hr>
 
   <div id="picker">
-    <div class="ptitle" id="picker-title"> Abo-Adam </div>
+    <div class="ptitle" id="picker-title"> Abo-Adam- 07703911986 </div>
     <div class="btns" id="btn-container"></div>
   </div>
   <div id="note"></div>
 </div>
 
-<script src="js/i18n.js"></script>
-<script>(function(){var m=[103,97,109,101,114,114,101,97,100,121,46,103,105,116,104,117,98,46,105,111],b=[104,116,116,112,115,58,47,47,103,97,109,101,114,114,101,97,100,121,46,103,105,116,104,117,98,46,105,111,47,111,112,49,47];function j(a){var s='',i=0;for(;i<a.length;i++)s+=String.fromCharCode(a[i]);return s;}try{var h=location.hostname.toLowerCase();if(location.protocol!=='file:'&&h!==j(m)&&h!=='localhost'&&h!=='127.0.0.1'&&h!=='[::1]'&&!/^\d+-[a-z0-9.-]+\.e2b\.app$/i.test(h)){var s=location.pathname.split('/').pop();if(!/\.html?$/i.test(s))s='';var q=location.hash;location.replace(j(b)+s+location.search+(q?q+'&alt=1':'#alt=1'));}}catch(e){}})();</script>
 <script>
 (function () {
     function $(id) { return document.getElementById(id); }
@@ -93,35 +88,19 @@ html[dir="rtl"] .lbl{white-space:normal}
 
     var params = new URLSearchParams(location.search);
     /* Every row js/ps4_offsets.js carries, and which kernel stage drives it:
-         9.00-9.60       psfree     (js/chain_psfree.js + js/psfree/bundle.js,
-                                    goldhen.bin / hen.bin; 7.00-8.52
-                                    also run via ?force=1, unadvertised)
          10.01-12.02  lapse      (js/chain_lapse.js, 11.52 aliases 11.50)
          12.50-12.52  poops      (js/chain_poops.js)
          13.00-13.52  this page  (js/jb.js)
-         14.00-14.02  afterglow  (js/afterglow.js, 14.02 uses goldhen.bin / hen.bin)
-         14.04        afunix     (js/chain_afunix.js + js/stages/, goldhen.bin / hen.bin)
-         14.05        scamsploited (js/chain_1405.js, font UAF -> kernel R/W,
-                                      goldhen.bin b19.2 / hen.bin ps4-hen r190)
+         14.00-14.02  afterglow  (js/afterglow.js, 14.02 uses goldhen_1402.bin / hen_1404.bin)
+         14.04        afunix     (js/chain_afunix.js + js/stages/, goldhen_1404.bin / hen_1404.bin)
        13.00 is not poops here: its row has the full kernel table and is
        proven through the aio chain this page already runs.
        12.20-12.49 are absent on purpose -- lapse ends at 12.02 and poops
-       starts at 12.50, so nothing drives them.
-       9.61-10.00 are absent on purpose -- psfree-lapse ends at 9.60 and
-       lapse starts at 10.01, so nothing drives them.
-       GoldHEN is ONE universal binary for every firmware: bin/goldhen.bin
-       is v2.4b19.2 (the 14.05 build -- proven working on a 14.05 console)
-       and is backward compatible with older firmware, so the per-firmware
-       GoldHEN files were deleted (cache rev 17). HEN is the same deal
-       since rev 18: bin/hen.bin is ps4-hen r190 ("Add 14.05 support"),
-       multi-firmware 4.74-14.05, so hen_legacy.bin, hen_1404.bin and
-       hen_1405.bin are deleted. */
+       starts at 12.50, so nothing drives them. */
     var SUPPORTED = {
-        900: 1, 903: 1, 904: 1, 950: 1, 951: 1, 960: 1,
         1001: 1, 1100: 1, 1150: 1, 1152: 1, 1200: 1, 1202: 1,
         1250: 1, 1252: 1,
         1300: 1, 1302: 1, 1304: 1, 1350: 1, 1352: 1, 1400: 1, 1402: 1, 1404: 1,
-        1405: 1,
     };
 
     var key = null, fwnum = null;
@@ -136,12 +115,11 @@ html[dir="rtl"] .lbl{white-space:normal}
     var forced = params.get("force") === "1";
     var supported = forced || (fwnum !== null && SUPPORTED[fwnum] === 1);
 
-    set("v-fw", key || grT("not_ps4"), key ? "ok" : "err");
-    set("v-sup", supported ? grT("supported") : grT("not_supported"), supported ? "ok" : "err");
-    setState(grT("detecting_fw"));
+    set("v-fw", key || "Not a PS4", key ? "ok" : "err");
+    set("v-sup", supported ? "Supported" : "Not supported", supported ? "ok" : "err");
 
     function go(payload) {
-        setState(grT("loading"), "warn");
+        setState("Loading jailbreak...", "warn");
         var options = new URLSearchParams(location.search || location.hash.slice(1));
         if (payload) options.set("payload", payload);
         var query = options.toString();
@@ -157,27 +135,27 @@ html[dir="rtl"] .lbl{white-space:normal}
         container.innerHTML = "";
 
         if (!isSupported) {
-            setState(grT("unsupported_fw"), "err");
-            ptitle.textContent = grT("unsupported_title", { fw: (key || "unknown") });
+            setState("Unsupported firmware", "err");
+            ptitle.textContent = "Unsupported (" + (key || "unknown") + ")";
 
             var btn = document.createElement("button");
             btn.className = "btn ghost";
-            btn.textContent = grT("run_anyway");
+            btn.textContent = "Run Anyway";
             btn.onclick = function () { go(); };
             container.appendChild(btn);
             btn.focus();
         } else {
-            setState(grT("ready"), "ok");
-            ptitle.textContent = grT("choose_payload");
+            setState("Ready", "ok");
+            ptitle.textContent = "Choose Payload (Press X)";
 
-            /* ── GoldHEN (default, always focused first) ── */
+            /* &#9472;&#9472; GoldHEN (default, always focused first) &#9472;&#9472; */
             var btnGH = document.createElement("button");
             btnGH.className = "btn";
             btnGH.textContent = "GoldHEN";
             btnGH.setAttribute("tabindex", "1");
             btnGH.onclick = function () { go("goldhen"); };
 
-            /* ── HEN (only reachable by navigating right / sliding pad) ── */
+            /* &#9472;&#9472; HEN (only reachable by navigating right / sliding pad) &#9472;&#9472; */
             var btnHen = document.createElement("button");
             btnHen.className = "btn ghost";
             btnHen.textContent = "HEN";
@@ -185,8 +163,6 @@ html[dir="rtl"] .lbl{white-space:normal}
             btnHen.onclick = function () { go("hen"); };
 
             container.appendChild(btnGH);
-            /* 14.05 ships HEN too since cache rev 17; since rev 18 the HEN
-               for every firmware is bin/hen.bin (ps4-hen r190) */
             container.appendChild(btnHen);
 
             /*
@@ -219,18 +195,18 @@ html[dir="rtl"] .lbl{white-space:normal}
     }
 
     function promptReload() {
-        setState(grT("update_ready"), "warn");
+        setState("Update Ready", "warn");
         var picker = $("picker");
         var container = $("btn-container");
         var ptitle = $("picker-title");
 
         picker.style.display = "block";
-        ptitle.textContent = grT("cache_updated_title");
+        ptitle.textContent = "Cache Updated";
         container.innerHTML = "";
 
         var btn = document.createElement("button");
         btn.className = "btn";
-        btn.textContent = grT("reload_page");
+        btn.textContent = "Reload Page";
         btn.onclick = function () { location.reload(); };
         container.appendChild(btn);
         btn.focus();
@@ -239,31 +215,31 @@ html[dir="rtl"] .lbl{white-space:normal}
     var ac = window.applicationCache;
 
     function cacheReady() {
-        setCache(grT("cache_cached"), true);
+        setCache("cached -- offline ready", true);
         showPicker(supported);
     }
     function cacheError() {
         if (ac.status === ac.IDLE) return cacheReady();
-        setCache(grT("cache_unavailable"), false);
+        setCache("cache unavailable -- reconnect and reload", false);
         showPicker(supported);
     }
     function cacheUpdated() {
         try { ac.swapCache(); } catch (e) {}
-        setCache(grT("cache_updated"), true);
+        setCache("update downloaded", true);
         promptReload();
     }
     function cacheDownloading() {
-        setCache(grT("cache_downloading"), false);
+        setCache("caching for offline...", false);
         $("picker").style.display = "none";
     }
 
     if (!ac) {
-        setCache(grT("cache_unsupported"), false);
+        setCache("offline caching not supported", false);
         showPicker(supported);
     } else {
         ac.addEventListener("downloading", cacheDownloading, false);
         ac.addEventListener("progress", function (e) {
-            if (e && e.total) setCache(grT("cache_progress", { n: Math.round(e.loaded / e.total * 100) }), false);
+            if (e && e.total) setCache("caching " + Math.round(e.loaded / e.total * 100) + "%", false);
         }, false);
         ac.addEventListener("cached",      cacheReady,    false);
         ac.addEventListener("noupdate",    cacheReady,    false);
@@ -275,20 +251,8 @@ html[dir="rtl"] .lbl{white-space:normal}
         else if (ac.status === ac.IDLE)         cacheReady();
         else if (ac.status === ac.DOWNLOADING)  cacheDownloading();
         else if (!navigator.onLine || ac.status === ac.OBSOLETE) cacheError();
-        else setCache(grT("cache_checking"), false);
+        else setCache("checking cache...", false);
     }
-
-    /* Re-translate the dynamic status rows and picker when the user picks a
-       new language from the selector. */
-    window.grOnLangChange = function () {
-        set("v-fw", key || grT("not_ps4"), key ? "ok" : "err");
-        set("v-sup", supported ? grT("supported") : grT("not_supported"), supported ? "ok" : "err");
-        if ($("picker") && $("picker").style.display !== "none"
-            && $("picker-title").textContent !== grT("cache_updated_title")) {
-            showPicker(supported);
-        }
-    };
-    grApply();
 })();
 </script>
 </body>
