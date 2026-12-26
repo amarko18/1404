@@ -436,4 +436,3 @@
   w.grFillLangSelect = fillSelect;
   w.grIsRtl = function () { return !!RTL[w.grLang]; };
 })(window);
-
